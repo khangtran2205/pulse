@@ -1,4 +1,4 @@
-.PHONY up down test test-race
+.PHONY: up down test test-race
 
 up:
 	docker compose up -d --wait
